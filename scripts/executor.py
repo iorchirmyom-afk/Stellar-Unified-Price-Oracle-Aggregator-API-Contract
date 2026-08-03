@@ -673,6 +673,8 @@ class OperationExecutor:
 def main() -> None:
     import argparse
 
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(
         description="Price Oracle off-chain executor service"
     )
